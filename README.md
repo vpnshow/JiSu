@@ -6,21 +6,18 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/jisu) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-极速云(JiSu) 主打**三网优化精品线路**，支持通用订阅，提供限时套餐、常规周期套餐、新人体验和不限时流量包。套餐页均标注 **10 倍率**：常规月付 **¥30、标称 1000GB/月**，按该倍率折合约 **100GB/月用量**；购买时需同时核对标称额度与折算用量。
-
 > [!NOTE]
 > **30 秒看懂极速云(JiSu)**
 >
-> - **10 倍率计费**：使用约 1GB 流量会扣减约 10GB 套餐额度，下表同时列出标称流量与折算用量。
-> - **常规月付**：¥30 至 ¥150，标称 1000GB 至 5000GB/月，折合约 100GB 至 500GB/月用量。
-> - **最低年付**：限时轻量年付 ¥320，标称 500GB/月，折合约 50GB/月用量，年付总额平均约 ¥26.67/月。
-> - **专属 8 折优惠码**：结算时输入 `eoht`，适用套餐与最终实付金额以结算页为准。
-> - **新人体验**：¥8.90/月，标称 100GB、折合约 10GB 用量，仅限新人且不能续费。
-> - **不限时套餐**：一次性 ¥329、¥658、¥800，标称总流量 1000GB、2000GB、2500GB，折合约 100GB、200GB、250GB 用量。
-> - **线路与解锁**：介绍列有 CN2 GIA、AS9929/10099、CMIN2，以及常规流媒体与 AI 平台解锁。
+> [访问官网](https://eoht.net/serve/airport/jisu) · [查看套餐与优惠码](https://eoht.net/serve/airport/jisu#jisu-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/jisu#jisu-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠码](https://eoht.net/serve/airport/jisu#jisu-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/jisu#jisu-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **10 倍率计费**：使用约 1GB，会扣约 10GB 套餐额度；下表区分标称流量与折算用量。
+> - **常规入门**：¥30/月、标称 1000GB/月，折合约 100GB 用量；轻量年付 ¥320、标称 500GB/月，折合约 50GB/月用量。
+> - **新人体验**：¥8.90/月、标称 100GB，折合约 10GB 用量，仅限新人且不能续费。
+> - **其他方案与优惠**：另有不限时总流量包；`eoht` 享 8 折，适用套餐与实付金额以结算页为准。
 >
+
+极速云(JiSu) 主打**三网优化精品线路**，支持通用订阅，提供限时套餐、常规周期套餐、新人体验和不限时流量包。套餐页均标注 **10 倍率**：常规月付 **¥30、标称 1000GB/月**，按该倍率折合约 **100GB/月用量**；购买时需同时核对标称额度与折算用量。
 
 <a id="jisu-official-website"></a>
 
